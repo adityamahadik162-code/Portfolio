@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Mahadik | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #1e293b;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home h1 {
+    font-size: 45px;
+}
+
+.home span {
+    color: #38bdf8;
+}
+
+.home p {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 12px 25px;
+    margin-top: 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #1e293b;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: 1px solid #38bdf8;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e293b;
+    color: #cbd5e1;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Aditya.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="home" id="home">
+    <h1>Hello, I'm <span>Aditya Mahadik</span></h1>
+    <h2>Computer Engineering Student</h2>
+    <p>
+        I am passionate about programming, technology,
+        Artificial Intelligence and Web Development.
+    </p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            Hello! My name is Aditya Ajit Mahadik.
+            I am a Computer Engineering student interested
+            in technology, programming and innovation.
+            My goal is to improve my technical skills
+            and build useful real-world projects.
+        </p>
+    </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>Bachelor of Technology (Computer Engineering)</h3>
+        <p>Zeal College of Engineering and Research, Pune</p>
+        <p>Currently Pursuing</p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Java</span>
+        <span>C++</span>
+        <span>Python</span>
+        <span>Problem Solving</span>
+        <span>GitHub</span>
+        <span>Communication</span>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A personal website to showcase my skills,
+        education and achievements.</p>
+    </div>
+
+    <div class="card">
+        <h3>Student Management System</h3>
+        <p>A project to manage student information
+        and academic records.</p>
+    </div>
+
+    <div class="card">
+        <h3>AI and Machine Learning</h3>
+        <p>Interested in developing intelligent
+        applications using AI and ML.</p>
+    </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+    <h2>Certifications & Achievements</h2>
+    <div class="card">
+        <p>• Programming and Technical Learning</p>
+        <p>• Online Courses and Certifications</p>
+        <p>• Academic Activities and Projects</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>Email: <a href="mailto:yourmail@gmail.com">
+        yourmail@gmail.com</a></p>
+
+        <p>LinkedIn:
+        <a href="https://www.linkedin.com/" target="_blank">
+        My LinkedIn</a></p>
+
+        <p>GitHub:
+        <a href="https://github.com/" target="_blank">
+        My GitHub</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> Aditya Mahadik.
+    All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
